@@ -1,0 +1,8 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Joke Templator",
+  "description": "Template engine for the Joke PHP framework (joke-php/templator). Compiles templates to PHP and supports directives, layouts, components, escaping and caching.",
+  "folders": [
+    "doc"
+  ]
+}
