@@ -2,7 +2,7 @@
     "name": "joke-php/templator",
     "description": "Templator for Joke micro-framework",
     "type": "library",
-    "version": "3.0.0",
+    "version": "3.0.1",
     "prefer-stable": true,
     "require": {
         "php": "^8.5",
